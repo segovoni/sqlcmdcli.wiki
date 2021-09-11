@@ -36,7 +36,7 @@ Anonymize all text columns longer than two characters!
 
 #### Examples
 
-`sqlcmdcli.exe anonymizedb -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourStrongPassword -verbose`
+`sqlcmdcli.exe anonymizedb -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourPassword -verbose`
 
 `sqlcmdcli.exe anondb -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
 
