@@ -36,9 +36,9 @@ Anonymize all text columns longer than two characters!
 
 #### Examples
 
-`sqlcmdcli.exe anonymizedb -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourPassword -verbose`
+`sqlcmdcli.exe anonymizedb -servername:BEER -databasename:WideWorldImporters -username:YourUserName -password:YourPassword -verbose`
 
-`sqlcmdcli.exe anondb -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
+`sqlcmdcli.exe anondb -s:BEER -d:WideWorldImporters -u:YourUserName -p:YourPassword`
 
 ## querystoreworkload (qsw)
 
@@ -68,9 +68,9 @@ Runs a specific workload to reproduce a query's regression. It can be used to an
 
 #### Examples
 
-`sqlcmdcli.exe querystoreworkload -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourPassword -verbose`
+`sqlcmdcli.exe querystoreworkload -servername:BEER -databasename:WideWorldImporters -username:YourUserName -password:YourPassword -verbose`
 
-`sqlcmdcli.exe qsw -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
+`sqlcmdcli.exe qsw -s:BEER -d:WideWorldImporters -u:YourUserName -p:YourPassword`
 
 ## stressdb (sdb)
 
@@ -100,9 +100,9 @@ Extracts the database schema and runs a query for each table
 
 #### Examples
 
-`sqlcmdcli.exe stressdb -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourPassword -verbose`
+`sqlcmdcli.exe stressdb -servername:BEER -databasename:WideWorldImporters -username:YourUserName -password:YourPassword -verbose`
 
-`sqlcmdcli.exe sdb -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
+`sqlcmdcli.exe sdb -s:BEER -d:WideWorldImporters -u:YourUserName -p:YourPassword`
 
 ## Feedback
 
