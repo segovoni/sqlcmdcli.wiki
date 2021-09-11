@@ -72,6 +72,38 @@ Runs a specific workload to reproduce a query's regression. It can be used to an
 
 `sqlcmdcli.exe qsw -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
 
+## stressdb (sdb)
+
+Extracts the database schema and runs a query for each table
+
+`sqlcmdcli.exe stressdb {options} [flags]`
+
+`sqlcmdcli.exe sdb {options} [flags]`
+
+#### Options
+
+`-servername: (-s:)` SQL Server instance name
+
+`-databasename: (-d:)` Database name
+
+`-username: (-u:)` SQL Server username
+
+`-password: (-p:)` Password
+
+#### Options inherited from parent commands
+
+`-help` Shows help for the command
+
+#### Flags
+
+`-verbose` Shows details about the results of running
+
+#### Examples
+
+`sqlcmdcli.exe stressdb -servername:BEER -databasename:PintOfBeer -username:YourName -password:YourPassword -verbose`
+
+`sqlcmdcli.exe sdb -s:BEER -d:PintOfBeer -u:YourName -p:YourStrongPassword`
+
 ## Feedback
 
 Thank you for checking out sqlcmdcli! Please [open an issue](https://github.com/segovoni/sqlcmdcli/issues) to send us feedback. We're looking forward to hearing it.
