@@ -1,5 +1,3 @@
-### anonymizedb (anondb)
-
 Anonymize all text columns longer than two characters!
 
 `sqlcmdcli.exe anonymizedb {options} [flags]`
