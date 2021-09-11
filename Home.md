@@ -42,7 +42,7 @@ Anonymize all text columns longer than two characters!
 
 ## querystoreworkload (qsw)
 
-Runs a specific workload to reproduce a query's regression. It can be used to analyze the regression of a query with the [SQL Server Query Store](https://docs.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store?WT.mc_id=DP-MVP-4029181). Once the regression has been identified, it is possible to proceed with the manual forcing of the optimal execution plan
+Runs a specific workload to reproduce a query's regression. It can be used to analyze the regression of a query with the [SQL Server Query Store](https://docs.microsoft.com/en-us/sql/relational-databases/performance/monitoring-performance-by-using-the-query-store?WT.mc_id=DP-MVP-4029181). Once the regression has been identified, it is possible to proceed with the manual forcing of the optimal execution plan!
 
 `sqlcmdcli.exe querystoreworkload {options} [flags]`
 
@@ -74,7 +74,7 @@ Runs a specific workload to reproduce a query's regression. It can be used to an
 
 ## stressdb (sdb)
 
-Extracts the database schema and runs a query for each table
+Extracts the database schema and runs a query for each table as fast as possible!
 
 `sqlcmdcli.exe stressdb {options} [flags]`
 
