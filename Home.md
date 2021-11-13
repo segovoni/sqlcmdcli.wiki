@@ -104,6 +104,46 @@ Extracts the database schema and runs a query for each table as fast as possible
 
 `sqlcmdcli.exe sdb -s:BEER -d:WideWorldImporters -u:YourUserName -p:YourPassword`
 
+## altercolumn (altercol)
+
+It alters a column with dependencies in your SQL Server database!
+
+`sqlcmdcli.exe altercolumn {options} [flags]`
+
+`sqlcmdcli.exe altercol {options} [flags]`
+
+#### Options
+
+`-servername: (-s:)` SQL Server instance name
+
+`-databasename: (-d:)` Database name
+
+`-username: (-u:)` SQL Server username
+
+`-password: (-p:)` Password
+
+`-schemaname: (-schema:)` The name of the table schema
+
+`-tablename: (-table:)` The name of the table
+
+`-columnname: (-column:)` The name of the column you want to modify
+
+`-columnrename:` The new name you want to assign to the column
+
+`-datatype: (-type:)` The new type you want to assign to the column
+
+#### Options inherited from parent commands
+
+`-help` Shows help for the command
+
+#### Flags
+
+`-verbose` Shows details about the results of running
+
+#### Examples
+
+`sqlcmdcli.exe altercolumn -servername:BEER -databasename:AdventureWorks2017 -username:YourUserName -password:YourPassword -schemaname:Person -tablename:Person -columnname:FirstName -datatype:nvarchar(100) -verbose`
+
 ## Feedback
 
 Thank you for checking out sqlcmdcli! Please [open an issue](https://github.com/segovoni/sqlcmdcli/issues) to send us feedback. We're looking forward to hearing it.
