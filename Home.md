@@ -66,9 +66,11 @@ Runs a specific workload to reproduce a query's regression. It can be used to an
 
 `-verbose` Shows details about the results of running
 
+`-psp` Activates the Parameter Sensitive Plan (PSP) Optimization workload
+
 #### Examples
 
-`sqlcmdcli.exe querystoreworkload -servername:BEER -databasename:WideWorldImporters -username:YourUserName -password:YourPassword -verbose`
+`sqlcmdcli.exe querystoreworkload -servername:BEER -databasename:WideWorldImporters -username:YourUserName -password:YourPassword -psp -verbose`
 
 `sqlcmdcli.exe qsw -s:BEER -d:WideWorldImporters -u:YourUserName -p:YourPassword`
 
