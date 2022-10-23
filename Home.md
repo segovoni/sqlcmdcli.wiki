@@ -26,6 +26,12 @@ Anonymize all text columns longer than two characters!
 
 `-password: (-p:)` Password
 
+`-schemaname: (-schema:)` The name of the table schema
+
+`-tablename: (-table:)` The name of the table
+
+`-columnname: (-column:)` The name of the column you want to anonymize
+
 #### Options inherited from parent commands
 
 `-help` Shows help for the command
